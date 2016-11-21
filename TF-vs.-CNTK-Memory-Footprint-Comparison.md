@@ -7,17 +7,18 @@ Single GPU max memory: 12GiB.
 
 Raw results: 
 
-batch size	CNTK Mem Footprint (MiB)	TF Mem Footprint (MiB)
-1	473	4343
-2	510	 4343
-4	797	 4343
-8	1061	 4343
-16	1579	4343
-32	2479	4343
-64	4555	4343
-128	9220	8695
-256	Exception	8951
-512	Exception	Exception
+|batch size	| CNTK Mem Footprint (MiB)	| TF Mem Footprint (MiB)
+| ------------- |:-------------:| -----:|
+|1	|473	|4343
+|2	|510	|4343
+|4	|797	 |4343
+|8	|1061	 |4343
+|16	|1579	|4343
+|32	|2479	|4343
+|64	|4555	|4343
+|128	|9220	|8695
+|256	|Exception	|8951
+|512	|Exception	|Exception
 
 
 The results show that:
