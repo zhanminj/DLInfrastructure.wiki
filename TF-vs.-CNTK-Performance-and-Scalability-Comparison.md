@@ -14,7 +14,7 @@
 2. Both CNTK and TF scales, with CNTK scales better with more GPUs. In particular, with 8 GPUs, the throughput of CNTK is 41% higher than TF.
 3. These TF results are very similar as the TF results from Nvidia, in terms of scalability.  
 
-Lessons:
+### Lessons:
 1. CNTK makes better use of the GPUs via NVIDIA APIs than TF does.  That is why 1GPU is better.
 2. The new NCCL optimizations make a big difference in CNTK.  You need to make sure that is turned on.
 3. Both TF and CNTK have gradient bit = 32.
