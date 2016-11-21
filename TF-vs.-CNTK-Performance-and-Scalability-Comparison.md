@@ -1,9 +1,9 @@
-Experimental setting:
-Training batch size: 32 (weak scaling)
-Iterations: 4000 per GPU 
-System: Intel(R) Xeon(R) CPU E5-2650 v4 @ 2.20GHz x 12 Cores, 8 X GeForce GTX Titan X, CUDA Driver: 367. 57, CUDA Toolkit 8.0, cuDNN 5.0
-Tensorflow: 0.11.0rc2
-CNTK 2.0 beta, 1-bit SDG
+# Experimental setting:
+- Training batch size: 32 (weak scaling)
+- Iterations: 4000 per GPU 
+- System: Intel(R) Xeon(R) CPU E5-2650 v4 @ 2.20GHz x 12 Cores, 8 X GeForce GTX Titan X, CUDA Driver: 367. 57, CUDA - Toolkit 8.0, cuDNN 5.0
+- Tensorflow: 0.11.0rc2
+- CNTK 2.0 beta, 1-bit SDG
 
 Scalability results:
  ![](https://github.com/zhanminj/DLInfrastructure/blob/master/images/resnet-18-cntk-vs-tf.png)
